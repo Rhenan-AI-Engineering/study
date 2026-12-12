@@ -7,5 +7,9 @@
       "url": "[2026-12-12T10:44:17+00:00] Iniciando túnel Cloudflare para 'aprenda' (127.0.0.1:9000)...\n[2026-12-12T10:44:23+00:00] Túnel 'aprenda' ativo em: https://ethics-new-selecting-snapshot.trycloudflare.com\nhttps://ethics-new-selecting-snapshot.trycloudflare.com",
       "online": true
     }
-  ]
+  ],
+  "updated_at": "2026-12-12T11:01:48+0000",
+  "projects": {
+    "aprenda": "https://cigarettes-device-newbie-motherboard.trycloudflare.com"
+  }
 }
