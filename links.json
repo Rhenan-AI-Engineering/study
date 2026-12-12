@@ -1,1 +1,11 @@
-{"updated_at":"2026-12-12T10:22:54+00:00","projects":{"aprenda":"https://theaters-cream-clearing-sections.trycloudflare.com"}}
+{
+  "atualizado_em": "2026-12-12T10:44:23+00:00",
+  "apps": [
+    {
+      "id": "aprenda",
+      "port": 9000,
+      "url": "[2026-12-12T10:44:17+00:00] Iniciando túnel Cloudflare para 'aprenda' (127.0.0.1:9000)...\n[2026-12-12T10:44:23+00:00] Túnel 'aprenda' ativo em: https://ethics-new-selecting-snapshot.trycloudflare.com\nhttps://ethics-new-selecting-snapshot.trycloudflare.com",
+      "online": true
+    }
+  ]
+}
